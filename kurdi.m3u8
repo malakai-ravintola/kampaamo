@@ -13,60 +13,57 @@ https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
 https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
 #EXTINF:-1 tvg-id="SterkTV.be" tvg-chno="7" tvg-name="Stêrk TV" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="Uutiset",Stêrk TV
 https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
-#EXTINF:-1 tvg-id="ZoomNews.us" tvg-chno="8" tvg-name="Zoom TV Kurdish" tvg-logo="https://t4.ftcdn.net/jpg/03/88/22/21/360_F_388222175_D6PTsMoUyegpPJ63zvkecPsZAttc95mD.jpg" group-title="Uutiset",Zoom TV Kurdish
-#EXTVLCOPT:http-referrer=https://zoomnews.info/
-https://live.zoomnews.info/live/Zoom_playlist.m3u8
-#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-chno="9" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Yleiset",Kurdistan TV
+#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-chno="8" tvg-name="Kurdistan TV" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="Yleiset",Kurdistan TV
 https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-chno="10" tvg-name="Kurdsat" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="Yleiset",Kurdsat
+#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-chno="9" tvg-name="Kurdsat" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="Yleiset",Kurdsat
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 tvg-id="WaarTV.iq" tvg-chno="11" tvg-name="Waar TV" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="Yleiset",Waar TV
+#EXTINF:-1 tvg-id="WaarTV.iq" tvg-chno="10" tvg-name="Waar TV" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="Yleiset",Waar TV
 https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
-#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-chno="12" tvg-name="AVA Media" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" group-title="Yleiset",AVA Media
+#EXTINF:-1 tvg-id="AVAMedia.iq" tvg-chno="11" tvg-name="AVA Media" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69" group-title="Yleiset",AVA Media
 http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
-#EXTINF:-1 tvg-id="AvarTV.iq" tvg-chno="13" tvg-name="Avar TV" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" group-title="Yleiset",Avar TV
+#EXTINF:-1 tvg-id="AvarTV.iq" tvg-chno="12" tvg-name="Avar TV" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" group-title="Yleiset",Avar TV
 https://avr.host247.net/live/AvarTv/playlist.m3u8
-#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq" tvg-chno="14" tvg-name="Al Iraqia Kurdish" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="Yleiset",Al Iraqia Kurdish
+#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq" tvg-chno="13" tvg-name="Al Iraqia Kurdish" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="Yleiset",Al Iraqia Kurdish
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
-#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-chno="15" tvg-name="TRT Kurdî" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Yleiset",TRT Kurdî
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-chno="14" tvg-name="TRT Kurdî" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Yleiset",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="IlkeTV.tr" tvg-chno="16" tvg-name="İlke TV" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" group-title="Yleiset",İlke TV
+#EXTINF:-1 tvg-id="IlkeTV.tr" tvg-chno="15" tvg-name="İlke TV" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" group-title="Yleiset",İlke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-id="RojavaTV.sy" tvg-chno="17" tvg-name="Rojava TV" tvg-logo="https://i.imgur.com/42noysO.png" group-title="Yleiset",Rojava TV
+#EXTINF:-1 tvg-id="RojavaTV.sy" tvg-chno="16" tvg-name="Rojava TV" tvg-logo="https://i.imgur.com/42noysO.png" group-title="Yleiset",Rojava TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 tvg-id="RonahiTV.sy" tvg-chno="18" tvg-name="Ronahî TV" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="Yleiset",Ronahî TV
+#EXTINF:-1 tvg-id="RonahiTV.sy" tvg-chno="17" tvg-name="Ronahî TV" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="Yleiset",Ronahî TV
 https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-id="CiraTV.de" tvg-chno="19" tvg-name="Çira TV" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="Yleiset",Çira TV
+#EXTINF:-1 tvg-id="CiraTV.de" tvg-chno="18" tvg-name="Çira TV" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="Yleiset",Çira TV
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 tvg-id="AryenTV.se" tvg-chno="20" tvg-name="Aryen TV" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="Yleiset",Aryen TV
+#EXTINF:-1 tvg-id="AryenTV.se" tvg-chno="19" tvg-name="Aryen TV" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="Yleiset",Aryen TV
 https://aryen.tv/live/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="KurdChannel.iq" tvg-chno="21" tvg-name="Kurd Channel" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="Yleiset",Kurd Channel
+#EXTINF:-1 tvg-id="KurdChannel.iq" tvg-chno="20" tvg-name="Kurd Channel" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="Yleiset",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="KomalaTV.se" tvg-chno="22" tvg-name="Komala TV" tvg-logo="https://i.imgur.com/D6KBLB8.png" group-title="Yleiset",Komala TV
+#EXTINF:-1 tvg-id="KomalaTV.se" tvg-chno="21" tvg-name="Komala TV" tvg-logo="https://i.imgur.com/D6KBLB8.png" group-title="Yleiset",Komala TV
 https://komhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="JinTV.nl" tvg-chno="23" tvg-name="Jin TV" tvg-logo="https://i.imgur.com/37ajg2j.png" group-title="Yleiset",Jin TV
+#EXTINF:-1 tvg-id="JinTV.nl" tvg-chno="22" tvg-name="Jin TV" tvg-logo="https://i.imgur.com/37ajg2j.png" group-title="Yleiset",Jin TV
 https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:-1 tvg-id="Mixkurdy.iq" tvg-chno="24" tvg-name="Mixkurdy" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="Yleiset",Mixkurdy
+#EXTINF:-1 tvg-id="Mixkurdy.iq" tvg-chno="23" tvg-name="Mixkurdy" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="Yleiset",Mixkurdy
 https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
-#EXTINF:-1 tvg-id="EmanTv.iq" tvg-chno="25" tvg-name="Eman TV" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="Yleiset",Eman TV
+#EXTINF:-1 tvg-id="EmanTv.iq" tvg-chno="24" tvg-name="Eman TV" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="Yleiset",Eman TV
 https://avr.host247.net/live/emantv/playlist.m3u8
-#EXTINF:-1 tvg-id="ZarokTV.tr" tvg-chno="26" tvg-name="Zarok TV Kurmancî" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Lapset",Zarok TV Kurmancî
+#EXTINF:-1 tvg-id="ZarokTV.tr" tvg-chno="25" tvg-name="Zarok TV Kurmancî" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Lapset",Zarok TV Kurmancî
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="27" tvg-name="Zarok TV Soranî" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Lapset",Zarok TV Soranî
+#EXTINF:-1 tvg-id="" tvg-chno="26" tvg-name="Zarok TV Soranî" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Lapset",Zarok TV Soranî
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-chno="28" tvg-name="Afarin TV" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="Lapset",Afarin TV
+#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-chno="27" tvg-name="Afarin TV" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="Lapset",Afarin TV
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="AfarinBaxcha.iq" tvg-chno="29" tvg-name="Afarin Baxcha" tvg-logo="https://afarin.tv/images/baxcha.png" group-title="Lapset",Afarin Baxcha
+#EXTINF:-1 tvg-id="AfarinBaxcha.iq" tvg-chno="28" tvg-name="Afarin Baxcha" tvg-logo="https://afarin.tv/images/baxcha.png" group-title="Lapset",Afarin Baxcha
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="4Kurd.fr" tvg-chno="30" tvg-name="4 Kurd" tvg-logo="" group-title="Musiikki",4 Kurd
+#EXTINF:-1 tvg-id="4Kurd.fr" tvg-chno="29" tvg-name="4 Kurd" tvg-logo="" group-title="Musiikki",4 Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MedMuzik.tr" tvg-chno="31" tvg-name="Med Muzîk" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Musiikki",Med Muzîk
+#EXTINF:-1 tvg-id="MedMuzik.tr" tvg-chno="30" tvg-name="Med Muzîk" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Musiikki",Med Muzîk
 http://54.36.110.140/live3/live3.m3u8
-#EXTINF:-1 tvg-id="NRTSport.iq" tvg-chno="32" tvg-name="NRT Sport" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="Urheilu",NRT Sport
+#EXTINF:-1 tvg-id="NRTSport.iq" tvg-chno="31" tvg-name="NRT Sport" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="Urheilu",NRT Sport
 https://andam.uk/ytlive/nrtsport/index.m3u8
-#EXTINF:-1 tvg-id="AmozhgaryTV.iq" tvg-chno="33" tvg-name="Amozhgary TV" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="Uskonto",Amozhgary TV
+#EXTINF:-1 tvg-id="AmozhgaryTV.iq" tvg-chno="32" tvg-name="Amozhgary TV" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="Uskonto",Amozhgary TV
 https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 tvg-id="FarmodaTV.iq" tvg-chno="34" tvg-name="Farmoda TV" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="Uskonto",Farmoda TV
+#EXTINF:-1 tvg-id="FarmodaTV.iq" tvg-chno="33" tvg-name="Farmoda TV" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="Uskonto",Farmoda TV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="SercemTV.tr" tvg-chno="35" tvg-name="Sercem TV" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="Uskonto",Sercem TV
+#EXTINF:-1 tvg-id="SercemTV.tr" tvg-chno="34" tvg-name="Sercem TV" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="Uskonto",Sercem TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
